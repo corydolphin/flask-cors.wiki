@@ -1,0 +1,27 @@
+Willkommen zu redditthrowaway.xyz's dokumentation!
+===================================================
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Setup:
+
+   setup/installation
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Module: 
+   
+   module/modules
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Weitere Komponenten:
+   
+   komponente/files
+
+Indizes und Tabellen
+====================
+
+* :ref:`genindex`
+* :ref:`modindex`
+* :ref:`search`
